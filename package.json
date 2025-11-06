@@ -1,0 +1,14 @@
+{
+  "name": "scholarship-agency-management",
+  "version": "0.1.0",
+  "description": "Firebase-backed Scholarship Agency Management System utilities",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'No build step defined'",
+    "lint": "echo 'No linter configured'",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "firebase": "^10.12.2"
+  }
+}
